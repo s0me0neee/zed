@@ -160,6 +160,7 @@
             "space c r": "editor::Rename",
             "g r": "editor::FindAllReferences",
             "space c a": "editor::ToggleCodeActions",
+            "space c d": "editor::Hover",
             "g shift-i": "editor::GoToImplementation",
             "g g": "vim::StartOfDocument",
             "space g b": "editor::BlameHover",
@@ -300,7 +301,7 @@
         }
     },
     {
-        "context": "vim_mode == normal",
+        "context": "vim_mode == normal && !menu",
         "bindings": {
             "space w v": "pane::SplitVertical",
             "space w s": "pane::SplitHorizontal",
@@ -429,7 +430,7 @@
         }
     },
     {
-        "context": "showing_completions",
+        "context": "showing_completions || showing_code_actions",
         "bindings": {
             "ctrl-j": "editor::ContextMenuNext",
             "ctrl-k": "editor::ContextMenuPrevious"

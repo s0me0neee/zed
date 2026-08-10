@@ -7,6 +7,8 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "hover_popover_sticky": false,
+    "hover_popover_enabled": false,
     "proxy": "",
     "markdown_preview_font_size": 16.0,
     "agent_ui_font_size": 17.0,
@@ -15,7 +17,7 @@
         "open_ai_compatible_api": {
             "model": ""
         },
-        "provider": "copilot"
+        "provider": "zed"
     },
     "format_on_save": "on",
     "vim": {
@@ -31,7 +33,7 @@
     "multi_cursor_modifier": "cmd_or_ctrl",
     "markdown_preview_code_font_family": "Maple Mono",
     "markdown_preview_font_family": "JetBrainsMono Nerd Font",
-    "agent_buffer_font_size": 15.0,
+    "agent_buffer_font_size": 16.0,
     "cli_default_open_behavior": "new_window",
     "agent_servers": {
         "claude-acp": {
@@ -76,6 +78,8 @@
         "dock": "bottom"
     },
     "agent": {
+        "default_width": 350.0,
+        "single_file_review": true,
         "expand_terminal_card": false,
         "dock": "right",
         "default_model": {
@@ -99,7 +103,7 @@
         "inactive_opacity": 1.0
     },
     "bottom_dock_layout": "contained",
-    "show_edit_predictions": true,
+    "show_edit_predictions": false,
     "tabs": {
         "show_close_button": "hover",
         "show_diagnostics": "all",
@@ -203,7 +207,7 @@
     "drag_and_drop_selection": {
         "enabled": false
     },
-    "hover_popover_delay": 0,
+    "hover_popover_delay": 400,
     "auto_signature_help": true,
     "horizontal_scroll_margin": 8.0,
     "vim_mode": true,
@@ -219,9 +223,9 @@
     "restore_on_startup": "last_workspace",
     "use_system_prompts": false,
     "when_closing_with_no_tabs": "keep_window_open",
-    "ui_font_size": 17.0,
-    "buffer_font_size": 16.0,
-    "theme": "Kanagawa Wave",
+    "ui_font_size": 18.0,
+    "buffer_font_size": 18.0,
+    "theme": "Tokyo Night Storm",
     "buffer_font_features": {
         "calt": true
     },
