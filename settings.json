@@ -7,17 +7,25 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "markdown_preview": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "code_font_family": "Maple Mono NF CN"
+    },
     "hover_popover_sticky": false,
     "hover_popover_enabled": false,
     "proxy": "",
-    "markdown_preview_font_size": 16.0,
     "agent_ui_font_size": 17.0,
     "agent_ui_font_family": "JetBrainsMono Nerd Font",
     "edit_predictions": {
+        "mode": "subtle",
+        "codestral": {
+            "prediction_debounce": 100,
+            "model": "codestral-latest"
+        },
         "open_ai_compatible_api": {
             "model": ""
         },
-        "provider": "zed"
+        "provider": "codestral"
     },
     "format_on_save": "on",
     "vim": {
@@ -31,8 +39,6 @@
     "vertical_scroll_margin": 4.0,
     "hide_mouse": "on_typing",
     "multi_cursor_modifier": "cmd_or_ctrl",
-    "markdown_preview_code_font_family": "Maple Mono",
-    "markdown_preview_font_family": "JetBrainsMono Nerd Font",
     "agent_buffer_font_size": 16.0,
     "cli_default_open_behavior": "new_window",
     "agent_servers": {
@@ -72,7 +78,7 @@
     "use_system_path_prompts": false,
     "base_keymap": "VSCode",
     "terminal": {
-        "font_family": "JetBrainsMono Nerd Font",
+        "font_family": "Maple Mono NF CN",
         "font_size": 17.0,
         "cursor_shape": "bar",
         "dock": "bottom"
@@ -131,6 +137,7 @@
         "active_language_button": true
     },
     "project_panel": {
+        "folder_indicator": "icon",
         "hide_hidden": false,
         "hide_root": true,
         "indent_guides": {
@@ -141,7 +148,6 @@
         },
         "auto_reveal_entries": true,
         "git_status": false,
-        "folder_icons": true,
         "file_icons": true,
         "entry_spacing": "comfortable",
         "default_width": 240.0,
@@ -214,7 +220,7 @@
     "ui_font_family": "JetBrainsMono Nerd Font",
     "buffer_line_height": "comfortable",
     "buffer_font_weight": 450.0,
-    "buffer_font_family": "Maple Mono",
+    "buffer_font_family": "Maple Mono NF CN",
     "icon_theme": "Catppuccin Frappé",
     "telemetry": {
         "diagnostics": false,
@@ -225,35 +231,35 @@
     "when_closing_with_no_tabs": "keep_window_open",
     "ui_font_size": 18.0,
     "buffer_font_size": 18.0,
-    "theme": "Tokyo Night Storm",
+    "theme": "cendre-soft",
     "buffer_font_features": {
         "calt": true
     },
-    "experimental.theme_overrides": {
-        "background.appearance": "transparent",
-        "background": "#10101480",
-        "panel.background": "#00000015",
-        "editor.background": "#00000000",
-        "tab_bar.background": "#00000015",
-        "terminal.background": "#00000000",
-        "toolbar.background": "#00000015",
-        "tab.inactive_background": "#00000000",
-        "tab.active_background": "#3f3f4650",
-        "border": "#00000000",
-        "status_bar.background": "#09090bBB",
-        "title_bar.background": "#09090bBB",
-        "border.variant": "#00000000",
-        "scrollbar.track.background": "#52525b20",
-        "scrollbar.track.border": "#00000000",
-        "scrollbar.thumb.background": "#52525b30",
-        "scrollbar.thumb.border": "#00000000",
-        "elevated_surface.background": "#90",
-        "surface.background": "#90",
-        "editor.active_line_number": "#ffffffcc",
-        "editor.gutter.background": "#00000000",
-        "editor.indent_guide": "#ffffff30",
-        "editor.indent_guide_active": "#ffffff80",
-        "editor.line_number": "#ffffff80",
-        "editor.active_line.background": "#3f3f4640"
-    }
+    // "experimental.theme_overrides": {
+    //     "background.appearance": "opaque",
+    //     "background": "#11101480",
+    //     "panel.background": "#00000015",
+    //     "editor.background": "#00000000",
+    //     "tab_bar.background": "#00000015",
+    //     "terminal.background": "#00000000",
+    //     "toolbar.background": "#00000015",
+    //     "tab.inactive_background": "#00000000",
+    //     "tab.active_background": "#3f3f4650",
+    //     "border": "#00000000",
+    //     "status_bar.background": "#09090bBB",
+    //     "title_bar.background": "#09090bBB",
+    //     "border.variant": "#00000000",
+    //     "scrollbar.track.background": "#52525b20",
+    //     "scrollbar.track.border": "#00000000",
+    //     "scrollbar.thumb.background": "#52525b30",
+    //     "scrollbar.thumb.border": "#00000000",
+    //     "elevated_surface.background": "#90",
+    //     "surface.background": "#90",
+    //     "editor.active_line_number": "#ffffffcc",
+    //     "editor.gutter.background": "#00000000",
+    //     "editor.indent_guide": "#ffffff30",
+    //     "editor.indent_guide_active": "#ffffff80",
+    //     "editor.line_number": "#ffffff80",
+    //     "editor.active_line.background": "#3f3f4640"
+    // }
 }
