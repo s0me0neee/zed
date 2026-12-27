@@ -8,22 +8,30 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
     "markdown_preview": {
-        "font_family": "JetBrainsMono Nerd Font",
+        "font_family": "Maple Mono NF CN",
         "code_font_family": "Maple Mono NF CN"
     },
     "hover_popover_sticky": false,
     "hover_popover_enabled": false,
     "proxy": "",
     "agent_ui_font_size": 17.0,
-    "agent_ui_font_family": "JetBrainsMono Nerd Font",
+    "agent_ui_font_family": "Maple Mono NF CN",
     "edit_predictions": {
+        "zed": {
+            "prediction_debounce": 100
+        },
         "mode": "subtle",
         "codestral": {
+            "api_url": "https://codestral.mistral.ai",
+            "max_tokens": 100,
             "prediction_debounce": 100,
             "model": "codestral-latest"
         },
         "open_ai_compatible_api": {
-            "model": ""
+            "prediction_debounce": 100,
+            "api_url": "https://api.deepseek.com",
+            "prompt_format": "deepseek_coder",
+            "model": "deepseek-flash"
         },
         "provider": "codestral"
     },
@@ -60,6 +68,9 @@
         }
     },
     "languages": {
+        "TOML": {
+            "show_edit_predictions": false
+        },
         "JSONC": {
             "show_edit_predictions": true
         }
@@ -109,7 +120,7 @@
         "inactive_opacity": 1.0
     },
     "bottom_dock_layout": "contained",
-    "show_edit_predictions": false,
+    "show_edit_predictions": true,
     "tabs": {
         "show_close_button": "hover",
         "show_diagnostics": "all",
@@ -214,10 +225,10 @@
         "enabled": false
     },
     "hover_popover_delay": 400,
-    "auto_signature_help": true,
+    "auto_signature_help": false,
     "horizontal_scroll_margin": 8.0,
     "vim_mode": true,
-    "ui_font_family": "JetBrainsMono Nerd Font",
+    "ui_font_family": "Maple Mono NF CN",
     "buffer_line_height": "comfortable",
     "buffer_font_weight": 450.0,
     "buffer_font_family": "Maple Mono NF CN",
@@ -231,35 +242,37 @@
     "when_closing_with_no_tabs": "keep_window_open",
     "ui_font_size": 18.0,
     "buffer_font_size": 18.0,
-    "theme": "cendre-soft",
+    "theme": "Kanagawa Wave",
     "buffer_font_features": {
         "calt": true
     },
-    // "experimental.theme_overrides": {
-    //     "background.appearance": "opaque",
-    //     "background": "#11101480",
-    //     "panel.background": "#00000015",
-    //     "editor.background": "#00000000",
-    //     "tab_bar.background": "#00000015",
-    //     "terminal.background": "#00000000",
-    //     "toolbar.background": "#00000015",
-    //     "tab.inactive_background": "#00000000",
-    //     "tab.active_background": "#3f3f4650",
-    //     "border": "#00000000",
-    //     "status_bar.background": "#09090bBB",
-    //     "title_bar.background": "#09090bBB",
-    //     "border.variant": "#00000000",
-    //     "scrollbar.track.background": "#52525b20",
-    //     "scrollbar.track.border": "#00000000",
-    //     "scrollbar.thumb.background": "#52525b30",
-    //     "scrollbar.thumb.border": "#00000000",
-    //     "elevated_surface.background": "#90",
-    //     "surface.background": "#90",
-    //     "editor.active_line_number": "#ffffffcc",
-    //     "editor.gutter.background": "#00000000",
-    //     "editor.indent_guide": "#ffffff30",
-    //     "editor.indent_guide_active": "#ffffff80",
-    //     "editor.line_number": "#ffffff80",
-    //     "editor.active_line.background": "#3f3f4640"
-    // }
+    "theme_overrides": {
+        "Kanagawa Wave": {
+            "background.appearance": "blurred",
+            // acrylic base: window + chrome
+            "background": "#1F1F28B3",
+            "title_bar.background": "#16161D99",
+            "title_bar.inactive_background": "#16161D99",
+            "status_bar.background": "#16161D99",
+            "tab_bar.background": "#00000000",
+            "toolbar.background": "#00000000",
+            "panel.background": "#16161D66",
+            "tab.inactive_background": "#00000000",
+            "tab.active_background": "#2A2A3780",
+            // editor sits directly on the blur
+            "editor.background": "#00000000",
+            "editor.gutter.background": "#00000000",
+            "editor.active_line.background": "#2A2A3760",
+            "terminal.background": "#00000000",
+            // floating windows: mostly opaque so code behind doesn't bleed through
+            "elevated_surface.background": "#1F1F28E6",
+            "surface.background": "#1F1F28D9",
+            "border": "#FFFFFF14",
+            "border.variant": "#FFFFFF0D",
+            "scrollbar.track.background": "#00000000",
+            "scrollbar.track.border": "#00000000",
+            "scrollbar.thumb.background": "#FFFFFF20",
+            "scrollbar.thumb.border": "#00000000"
+        }
+    }
 }
